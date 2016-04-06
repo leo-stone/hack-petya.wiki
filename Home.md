@@ -1,1 +1,3 @@
 Welcome to the hack-petya wiki!
+
+Everyone is invitetd .....
